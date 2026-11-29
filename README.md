@@ -2,6 +2,10 @@
 
 # Doorway Detection v12
 
+## 시연 영상 / Demo video
+
+https://github.com/user-attachments/assets/68ac01a4-200b-4679-8547-6333c243572f
+
 ## 한국어
 
 Intel RealSense D435i의 RGB 영상에서 문틀과 열린 틈을 탐지합니다. Depth 영상으로 열린 틈의 폭과 거리를 계산하고, 탐지 표시가 들어간 화면을 MP4로 녹화할 수 있습니다.
