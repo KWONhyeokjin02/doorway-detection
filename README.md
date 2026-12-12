@@ -24,7 +24,7 @@
 
 ## Demo Video / 실제 시연 영상
 
-<video src="https://github.com/user-attachments/assets/68ac01a4-200b-4679-8547-6333c243572f" width="720" controls></video>
+https://github.com/user-attachments/assets/68ac01a4-200b-4679-8547-6333c243572f
 
 </div>
 
